@@ -1,52 +1,65 @@
 /* ==========================================================================
-   Base: Executive Obsidian & Champagne Gold Design System
+   Base: Ahmed Rezk Official Brand Pack v2.0 — Carbon Black, Crimson Red & White
    ========================================================================== */
 
 :root {
-    /* Brand Accents — Brushed Champagne Gold */
-    --gold: #D4AF37;
-    --gold-light: #E8CA6A;
-    --gold-dark: #A88420;
-    --gold-soft: rgba(212, 175, 55, 0.12);
-    --gold-border: rgba(212, 175, 55, 0.28);
-    --gold-glow: rgba(212, 175, 55, 0.22);
+    /* Official Brand Guidelines v2.0 Palette (Page 6 Exact Hex Codes) */
+    --carbon: #161615;
+    --paper: #FFFFFF;
+    --red: #D11F2A;
+    --deep-red: #A8121C;
+    --light-red: #F0565C;
+    --graphite: #2A2A29;
+    --silver: #BDBDBA;
+    --mist: #F1F1EF;
 
-    /* Semantic Colors */
+    /* Semantic Brand Aliases */
+    --brand: var(--red);
+    --brand-light: var(--light-red);
+    --brand-bright: var(--red);
+    --brand-dark: var(--deep-red);
+    --brand-soft: rgba(209, 31, 42, 0.13);
+    --brand-border: rgba(209, 31, 42, 0.34);
+    --brand-glow: rgba(209, 31, 42, 0.24);
+
+    /* Semantic */
     --success: #10B981;
     --success-soft: rgba(16, 185, 129, 0.14);
 
-    /* Dark Mode Palette (Default — Executive Obsidian) */
-    --bg-primary: #07080B;
-    --bg-secondary: #0C0E14;
-    --bg-elevated: #12151F;
-    --bg-card: rgba(18, 21, 31, 0.72);
-    --bg-card-hover: rgba(24, 28, 41, 0.88);
-    --bg-glass: rgba(255, 255, 255, 0.03);
-    --bg-pill: rgba(255, 255, 255, 0.045);
-    --nav-bg: rgba(7, 8, 11, 0.78);
-    --nav-bg-scrolled: rgba(7, 8, 11, 0.92);
+    /* Dark Mode Palette (Default — Official Carbon #161615 & Graphite #2A2A29) */
+    --bg-primary: var(--carbon);
+    --bg-secondary: #1D1D1C;
+    --bg-elevated: var(--graphite);
+    --bg-card: rgba(34, 34, 33, 0.86);
+    --bg-card-hover: rgba(42, 42, 41, 0.96);
+    --bg-glass: rgba(255, 255, 255, 0.035);
+    --bg-pill: rgba(255, 255, 255, 0.055);
+    --nav-bg: rgba(22, 22, 21, 0.86);
+    --nav-bg-scrolled: rgba(22, 22, 21, 0.96);
 
-    /* Typography Colors */
-    --text-primary: #F4F5F7;
-    --text-secondary: #B4BCC8;
-    --text-muted: #7C8594;
-    --text-on-gold: #090A0E;
+    /* Typography Colors (Silver #BDBDBA + Paper #FFFFFF) */
+    --text-primary: var(--paper);
+    --text-secondary: var(--silver);
+    --text-muted: #939390;
+    --text-on-brand: var(--paper);
 
     /* Borders & Hairlines */
     --border: rgba(255, 255, 255, 0.08);
-    --border-strong: rgba(255, 255, 255, 0.14);
-    --grid-line: rgba(255, 255, 255, 0.03);
+    --border-strong: rgba(255, 255, 255, 0.15);
+
+    /* Official Brand Background Pattern */
+    --brand-pattern: url('../assets/brand/AR-pattern-carbon.svg');
+    --brand-pattern-opacity: 0.42;
 
     /* Shadows */
-    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
-    --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.42);
-    --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.56);
-    --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.22);
+    --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.34);
+    --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.48);
+    --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.62);
+    --shadow-brand: 0 10px 30px rgba(209, 31, 42, 0.28);
 
-    /* Typography Families */
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    --font-serif: 'Playfair Display', Georgia, serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    /* Official Brand Typography (Page 7: Single font Alexandria for all UI/Copy/Figures) */
+    --font-sans: 'Alexandria', Arial, Tahoma, sans-serif;
+    --font-mono: 'Alexandria', Arial, Tahoma, sans-serif;
 
     /* Layout Rhythm */
     --container-max: 1200px;
@@ -61,38 +74,54 @@
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Ivory Executive Light Theme */
+/* Official Light Theme (Mist #F1F1EF + Paper #FFFFFF + Carbon #161615 + Red #D11F2A) */
 [data-theme="light"] {
-    --gold: #A67C1E;
-    --gold-light: #C69A32;
-    --gold-dark: #856112;
-    --gold-soft: rgba(166, 124, 30, 0.1);
-    --gold-border: rgba(166, 124, 30, 0.32);
-    --gold-glow: rgba(166, 124, 30, 0.14);
+    --brand: var(--red);
+    --brand-light: var(--red);
+    --brand-bright: var(--red);
+    --brand-dark: var(--deep-red);
+    --brand-soft: rgba(209, 31, 42, 0.09);
+    --brand-border: rgba(209, 31, 42, 0.28);
+    --brand-glow: rgba(209, 31, 42, 0.14);
 
-    --bg-primary: #F8F7F4;
-    --bg-secondary: #EFECE6;
-    --bg-elevated: #FFFFFF;
-    --bg-card: rgba(255, 255, 255, 0.86);
-    --bg-card-hover: rgba(255, 255, 255, 0.98);
-    --bg-glass: rgba(15, 23, 42, 0.03);
-    --bg-pill: rgba(15, 23, 42, 0.045);
-    --nav-bg: rgba(248, 247, 244, 0.82);
-    --nav-bg-scrolled: rgba(248, 247, 244, 0.95);
+    --bg-primary: var(--mist);
+    --bg-secondary: #E7E7E4;
+    --bg-elevated: var(--paper);
+    --bg-card: rgba(255, 255, 255, 0.92);
+    --bg-card-hover: var(--paper);
+    --bg-glass: rgba(22, 22, 21, 0.035);
+    --bg-pill: rgba(22, 22, 21, 0.055);
+    --nav-bg: rgba(241, 241, 239, 0.88);
+    --nav-bg-scrolled: rgba(241, 241, 239, 0.97);
 
-    --text-primary: #111318;
-    --text-secondary: #434B59;
-    --text-muted: #6C7484;
-    --text-on-gold: #FFFFFF;
+    --text-primary: var(--carbon);
+    --text-secondary: var(--graphite);
+    --text-muted: #6E6E6A;
+    --text-on-brand: var(--paper);
 
-    --border: rgba(17, 19, 24, 0.09);
-    --border-strong: rgba(17, 19, 24, 0.16);
-    --grid-line: rgba(17, 19, 24, 0.04);
+    --border: rgba(22, 22, 21, 0.09);
+    --border-strong: rgba(22, 22, 21, 0.16);
 
-    --shadow-sm: 0 4px 16px rgba(17, 19, 24, 0.06);
-    --shadow-md: 0 12px 32px rgba(17, 19, 24, 0.09);
-    --shadow-lg: 0 24px 56px rgba(17, 19, 24, 0.13);
-    --shadow-gold: 0 10px 28px rgba(166, 124, 30, 0.22);
+    --brand-pattern: url('../assets/brand/AR-pattern-light.svg');
+    --brand-pattern-opacity: 0.65;
+
+    --shadow-sm: 0 4px 16px rgba(22, 22, 21, 0.06);
+    --shadow-md: 0 12px 32px rgba(22, 22, 21, 0.1);
+    --shadow-lg: 0 24px 56px rgba(22, 22, 21, 0.14);
+    --shadow-brand: 0 10px 28px rgba(200, 27, 38, 0.22);
+}
+
+/* Theme-Aware Brand Asset Helpers */
+.brand-light-only {
+    display: none !important;
+}
+
+[data-theme="light"] .brand-dark-only {
+    display: none !important;
+}
+
+[data-theme="light"] .brand-light-only {
+    display: block !important;
 }
 
 /* Reset */
@@ -126,13 +155,13 @@ body.modal-open {
 
 /* Selection */
 ::selection {
-    background: var(--gold);
-    color: var(--text-on-gold);
+    background: var(--brand);
+    color: var(--text-on-brand);
 }
 
 /* Focus Accessibility */
 :focus-visible {
-    outline: 2px solid var(--gold);
+    outline: 2px solid var(--brand);
     outline-offset: 3px;
     border-radius: 6px;
 }
@@ -147,34 +176,35 @@ body.modal-open {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: rgba(212, 175, 55, 0.45);
+    background: rgba(209, 31, 42, 0.55);
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: var(--gold);
+    background: var(--brand);
 }
 
-/* Typography Defaults */
+/* Typography Defaults (Page 7: Titles/Headings SemiBold 600, Body Regular 400, Lead Light 300, Figures Medium 500) */
 h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -0.025em;
+    font-weight: 600;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
     color: var(--text-primary);
 }
 
 p {
+    font-weight: 400;
     color: var(--text-secondary);
 }
 
 a {
-    color: var(--gold);
+    color: var(--brand-light);
     text-decoration: none;
     transition: color 0.25s ease;
 }
 
 a:hover {
-    color: var(--gold-light);
+    color: var(--brand);
 }
 
 img {
@@ -195,7 +225,7 @@ button {
     left: 0;
     height: 3px;
     width: 0%;
-    background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light));
+    background: linear-gradient(90deg, var(--brand-dark), var(--brand), var(--brand-light));
     z-index: 1200;
     transition: width 0.08s linear;
     pointer-events: none;

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pages: Hero Executive Typography, Editorial Portrait Frame, KPI Metrics Strip
+   Pages: Hero Executive Typography, Official Signature, Portrait & KPI Strip
    ========================================================================== */
 
 .hero-text {
@@ -17,8 +17,8 @@
     border-radius: var(--radius-pill);
     background: var(--bg-card);
     border: 1px solid var(--border-strong);
-    margin-bottom: 1.6rem;
-    font-size: 0.84rem;
+    margin-bottom: 1.45rem;
+    font-size: 0.82rem;
     color: var(--text-secondary);
 }
 
@@ -36,50 +36,61 @@
 }
 
 .status-location i {
-    color: var(--gold);
+    color: var(--brand-light);
     margin-right: 0.25rem;
 }
 
 .hero-title {
-    margin-bottom: 1.35rem;
+    margin-bottom: 1.25rem;
 }
 
 .greeting {
     display: block;
     font-family: var(--font-mono);
-    font-size: 0.84rem;
+    font-size: 0.8rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.16em;
-    color: var(--gold);
-    margin-bottom: 0.85rem;
+    color: var(--brand-light);
+    margin-bottom: 0.75rem;
 }
 
-.name {
+[data-theme="light"] .greeting {
+    color: var(--brand);
+}
+
+.hero-signature-wrap {
+    margin-bottom: 0.55rem;
+}
+
+.hero-signature-img {
+    height: clamp(54px, 7.5vw, 84px);
+    width: auto;
+    object-fit: contain;
+}
+
+.hero-fullname-sub {
     display: block;
-    font-size: clamp(2.55rem, 5.2vw, 4.15rem);
-    font-weight: 800;
-    line-height: 1.08;
-    letter-spacing: -0.035em;
+    font-size: clamp(1.15rem, 2.2vw, 1.48rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
     color: var(--text-primary);
 }
 
-.name-accent {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-weight: 600;
-    background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+.hero-fullname-sub span {
+    color: var(--brand-light);
+}
+
+[data-theme="light"] .hero-fullname-sub span {
+    color: var(--brand);
 }
 
 .hero-description {
-    font-size: 1.08rem;
-    line-height: 1.75;
+    font-size: 1.02rem;
+    line-height: 1.78;
     color: var(--text-secondary);
     max-width: 560px;
-    margin-bottom: 2.1rem;
+    margin-bottom: 2rem;
 }
 
 .hero-description strong {
@@ -102,7 +113,7 @@
 }
 
 /* ==========================================================================
-   Editorial Portrait Frame (Hero Right)
+   Editorial Portrait Frame (Hero Right) with Official AR 3D Mark
    ========================================================================== */
 .hero-visual {
     display: flex;
@@ -118,9 +129,9 @@
     position: absolute;
     inset: -14px;
     border-radius: 30px;
-    background: linear-gradient(145deg, var(--gold-border), transparent 55%, var(--gold-soft));
-    filter: blur(20px);
-    opacity: 0.7;
+    background: linear-gradient(145deg, var(--brand-border), transparent 55%, var(--brand-soft));
+    filter: blur(22px);
+    opacity: 0.75;
     z-index: 0;
 }
 
@@ -131,7 +142,7 @@
     overflow: hidden;
     aspect-ratio: 4 / 5;
     background: var(--bg-elevated);
-    border: 1px solid var(--gold-border);
+    border: 1px solid var(--brand-border);
     box-shadow: var(--shadow-lg);
 }
 
@@ -150,8 +161,30 @@
 .portrait-overlay-gradient {
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, transparent 52%, rgba(7, 8, 11, 0.88) 100%);
+    background: linear-gradient(180deg, transparent 50%, rgba(17, 17, 16, 0.92) 100%);
     pointer-events: none;
+}
+
+.portrait-brand-corner {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 44px;
+    height: 44px;
+    padding: 7px;
+    border-radius: 12px;
+    background: rgba(17, 17, 16, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.portrait-brand-corner img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .portrait-caption {
@@ -161,20 +194,20 @@
     bottom: 1.2rem;
     display: flex;
     flex-direction: column;
-    gap: 0.15rem;
+    gap: 0.18rem;
     text-align: left;
 }
 
 .caption-role {
-    font-size: 1rem;
+    font-size: 0.98rem;
     font-weight: 700;
     color: #FFFFFF;
 }
 
 .caption-company {
     font-family: var(--font-mono);
-    font-size: 0.76rem;
-    color: var(--gold-light);
+    font-size: 0.74rem;
+    color: var(--brand-light);
     letter-spacing: 0.03em;
 }
 
@@ -188,7 +221,7 @@
     padding: 0.65rem 0.95rem;
     border-radius: 14px;
     background: var(--bg-elevated);
-    border: 1px solid var(--gold-border);
+    border: 1px solid var(--brand-border);
     box-shadow: var(--shadow-md);
     text-align: left;
     backdrop-filter: blur(12px);
@@ -198,8 +231,8 @@
     width: 34px;
     height: 34px;
     border-radius: 9px;
-    background: var(--gold-soft);
-    color: var(--gold);
+    background: var(--brand-soft);
+    color: var(--brand-light);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -207,9 +240,13 @@
     flex-shrink: 0;
 }
 
+[data-theme="light"] .floating-badge i {
+    color: var(--brand);
+}
+
 .floating-badge strong {
     display: block;
-    font-size: 0.84rem;
+    font-size: 0.82rem;
     color: var(--text-primary);
     line-height: 1.2;
 }
@@ -252,20 +289,21 @@
 }
 
 .metric-value {
-    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
-    font-weight: 800;
+    font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
     letter-spacing: -0.02em;
-    color: var(--gold-light);
+    color: var(--brand-light);
     margin-bottom: 0.2rem;
 }
 
 [data-theme="light"] .metric-value {
-    color: var(--gold-dark);
+    color: var(--brand);
 }
 
 .metric-label {
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--text-muted);
@@ -311,7 +349,7 @@
     width: 3px;
     height: 7px;
     border-radius: 2px;
-    background: var(--gold);
+    background: var(--brand-light);
     animation: scroll-wheel 1.8s infinite;
 }
 
@@ -326,6 +364,11 @@
 @media (max-width: 960px) {
     .hero-text {
         align-items: center;
+    }
+
+    .hero-signature-wrap {
+        display: flex;
+        justify-content: center;
     }
 
     .hero-description {

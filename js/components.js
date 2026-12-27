@@ -24,7 +24,7 @@ export function initThemeToggle() {
     const applyTheme = (theme) => {
         root.setAttribute('data-theme', theme);
         if (themeMeta) {
-            themeMeta.setAttribute('content', theme === 'light' ? '#F8F7F4' : '#07080B');
+            themeMeta.setAttribute('content', theme === 'light' ? '#F1F1EF' : '#161615');
         }
         try {
             localStorage.setItem('ar-portfolio-theme', theme);

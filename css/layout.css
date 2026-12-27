@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Layout: Containers, Navbar, Hero Grid, Section Headers, Responsive
+   Layout: Containers, Official AR Navbar, Carbon Pattern Hero, Section Headers
    ========================================================================== */
 
 .container {
@@ -13,14 +13,14 @@ section {
     position: relative;
 }
 
-/* Subtle section divider line */
+/* Crisp section divider */
 section:not(.hero)::before {
     content: '';
     position: absolute;
     top: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: min(86%, 1100px);
+    width: min(88%, 1120px);
     height: 1px;
     background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
 }
@@ -51,7 +51,7 @@ section:not(.hero)::before {
 .nav-container {
     max-width: var(--container-max);
     margin: 0 auto;
-    padding: 0.9rem var(--container-padding);
+    padding: 0.8rem var(--container-padding);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -61,52 +61,29 @@ section:not(.hero)::before {
 .nav-logo {
     display: inline-flex;
     align-items: center;
-    gap: 0.7rem;
     text-decoration: none;
-    color: var(--text-primary);
+    flex-shrink: 0;
 }
 
-.logo-mark {
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-family: var(--font-serif);
-    font-size: 1.05rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--gold-light);
-    background: linear-gradient(145deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.04));
-    border: 1px solid var(--gold-border);
-    transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+.nav-logo-img {
+    height: 36px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.25s var(--ease-out), opacity 0.25s ease;
 }
 
-[data-theme="light"] .logo-mark {
-    color: var(--gold-dark);
-}
-
-.nav-logo:hover .logo-mark {
+.nav-logo:hover .nav-logo-img {
     transform: translateY(-1px);
-    box-shadow: var(--shadow-gold);
-}
-
-.logo-name {
-    font-weight: 700;
-    font-size: 0.98rem;
-    letter-spacing: -0.01em;
-    color: var(--text-primary);
 }
 
 .nav-menu {
     display: flex;
     align-items: center;
     list-style: none;
-    gap: 0.35rem;
+    gap: 0.3rem;
     background: var(--bg-glass);
     border: 1px solid var(--border);
-    padding: 0.3rem;
+    padding: 0.28rem;
     border-radius: var(--radius-pill);
 }
 
@@ -115,7 +92,7 @@ section:not(.hero)::before {
     padding: 0.45rem 0.95rem;
     border-radius: var(--radius-pill);
     color: var(--text-secondary);
-    font-size: 0.88rem;
+    font-size: 0.86rem;
     font-weight: 500;
     text-decoration: none;
     transition: color 0.25s ease, background-color 0.25s ease;
@@ -127,9 +104,10 @@ section:not(.hero)::before {
 }
 
 .nav-link.active {
-    color: var(--text-on-gold);
-    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    color: var(--text-on-brand);
+    background: linear-gradient(135deg, var(--brand-bright), var(--brand-dark));
     font-weight: 600;
+    box-shadow: 0 4px 14px rgba(209, 31, 42, 0.32);
 }
 
 .nav-mobile-cta {
@@ -157,9 +135,9 @@ section:not(.hero)::before {
 }
 
 .theme-toggle:hover {
-    color: var(--gold);
-    border-color: var(--gold-border);
-    background: var(--gold-soft);
+    color: var(--brand-light);
+    border-color: var(--brand-border);
+    background: var(--brand-soft);
 }
 
 .theme-toggle .icon-moon {
@@ -210,7 +188,7 @@ section:not(.hero)::before {
 }
 
 /* ==========================================================================
-   Hero Layout
+   Hero Layout with Official AR Geometric Carbon Pattern
    ========================================================================== */
 .hero {
     min-height: 100vh;
@@ -229,38 +207,38 @@ section:not(.hero)::before {
     overflow: hidden;
 }
 
-.hero-grid {
+.hero-pattern {
     position: absolute;
     inset: 0;
-    background-image:
-        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-    background-size: 64px 64px;
-    mask-image: radial-gradient(ellipse 75% 65% at 50% 35%, #000 35%, transparent 100%);
-    -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 35%, #000 35%, transparent 100%);
+    background-image: var(--brand-pattern);
+    background-size: 980px auto;
+    background-position: center;
+    opacity: var(--brand-pattern-opacity);
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 40%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 40%, #000 30%, transparent 100%);
 }
 
 .hero-glow {
     position: absolute;
     border-radius: 50%;
-    filter: blur(110px);
-    opacity: 0.42;
+    filter: blur(120px);
+    opacity: 0.38;
 }
 
 .hero-glow-1 {
-    width: 520px;
-    height: 520px;
-    top: -120px;
-    right: -60px;
-    background: radial-gradient(circle, var(--gold-glow), transparent 70%);
+    width: 540px;
+    height: 540px;
+    top: -140px;
+    right: -80px;
+    background: radial-gradient(circle, var(--brand-glow), transparent 70%);
 }
 
 .hero-glow-2 {
-    width: 440px;
-    height: 440px;
+    width: 420px;
+    height: 420px;
     bottom: -140px;
     left: -100px;
-    background: radial-gradient(circle, rgba(148, 163, 184, 0.14), transparent 70%);
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 70%);
 }
 
 .hero-container {
@@ -293,38 +271,41 @@ section:not(.hero)::before {
     align-items: center;
     gap: 0.5rem;
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.74rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.16em;
-    color: var(--gold);
-    background: var(--gold-soft);
-    border: 1px solid var(--gold-border);
-    padding: 0.38rem 0.9rem;
+    color: var(--brand-light);
+    background: var(--brand-soft);
+    border: 1px solid var(--brand-border);
+    padding: 0.38rem 0.95rem;
     border-radius: var(--radius-pill);
     margin-bottom: 1.1rem;
 }
 
+[data-theme="light"] .section-eyebrow {
+    color: var(--brand);
+}
+
 .section-title {
-    font-size: clamp(2rem, 4vw, 2.85rem);
-    font-weight: 800;
-    letter-spacing: -0.03em;
+    font-size: clamp(1.95rem, 4vw, 2.75rem);
+    font-weight: 600;
+    letter-spacing: -0.025em;
     margin-bottom: 0.9rem;
     color: var(--text-primary);
 }
 
 .title-accent {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-weight: 600;
-    background: linear-gradient(135deg, var(--gold-light), var(--gold));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: var(--brand-light);
+}
+
+[data-theme="light"] .title-accent {
+    color: var(--brand);
 }
 
 .section-subtitle {
     font-size: 1.05rem;
+    font-weight: 300;
     color: var(--text-secondary);
     line-height: 1.65;
 }
@@ -402,8 +383,8 @@ section:not(.hero)::before {
         --container-padding: 1.15rem;
     }
 
-    .logo-name {
-        display: none;
+    .nav-logo-img {
+        height: 30px;
     }
 
     .hero {
