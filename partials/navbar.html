@@ -1,20 +1,41 @@
-<nav class="navbar">
+<nav class="navbar" aria-label="Primary Navigation">
     <div class="nav-container">
-        <div class="nav-logo">
-            <span class="logo-text">AR</span>
-        </div>
-        <ul class="nav-menu">
-            <li><a href="#home" class="nav-link">Home</a></li>
+        <a href="#home" class="nav-logo" aria-label="Ahmed El Sayed Rezk - Home">
+            <span class="logo-mark">AR</span>
+            <span class="logo-name">Ahmed Rezk</span>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
             <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#experience" class="nav-link">Experience</a></li>
             <li><a href="#skills" class="nav-link">Skills</a></li>
             <li><a href="#projects" class="nav-link">Certifications</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="nav-mobile-cta">
+                <a href="https://drive.google.com/file/d/1pJkfC7AMcGABMIpdLbW1yCKWhjWqK-OK/view?usp=sharing"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <i class="fas fa-file-alt"></i>
+                    <span>View Resume</span>
+                </a>
+            </li>
         </ul>
-        <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
+
+        <div class="nav-actions">
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Switch theme">
+                <i class="fas fa-sun icon-sun"></i>
+                <i class="fas fa-moon icon-moon"></i>
+            </button>
+            <a href="https://drive.google.com/file/d/1pJkfC7AMcGABMIpdLbW1yCKWhjWqK-OK/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-resume-btn">
+                <i class="fas fa-file-alt"></i>
+                <span>Resume</span>
+            </a>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </div>
 </nav>

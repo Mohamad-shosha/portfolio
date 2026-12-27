@@ -1,38 +1,92 @@
 <section id="skills" class="skills">
     <div class="container">
         <div class="section-header scroll-animate">
-            <h2 class="section-title">Technical & Professional Skills</h2>
-            <p class="section-subtitle">Core strengths I bring to organizations</p>
+            <span class="section-eyebrow">Core Competencies</span>
+            <h2 class="section-title">Executive &amp; Technical <span class="title-accent">Capabilities</span></h2>
+            <p class="section-subtitle">A multidisciplinary toolkit spanning product strategy, industrial operations, commercial leadership, and enterprise CRM systems.</p>
         </div>
 
-        <div class="skills-grid">
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar scroll-animate" role="tablist" aria-label="Filter skills by category" id="skillsFilterBar">
+            <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All Pillars</button>
+            <button type="button" class="filter-btn" data-skill-filter="strategy" role="tab" aria-selected="false">Product &amp; Strategy</button>
+            <button type="button" class="filter-btn" data-skill-filter="operations" role="tab" aria-selected="false">Industrial &amp; Operations</button>
+            <button type="button" class="filter-btn" data-skill-filter="leadership" role="tab" aria-selected="false">Leadership &amp; Commercial</button>
+            <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">Enterprise Systems</button>
+        </div>
 
-            <div class="skill-item stagger-item"><i class="fas fa-cogs"></i><span>Product Development</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-chart-line"></i><span>Strategic Planning</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-search"></i><span>Market Analysis</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-briefcase"></i><span>Business Development</span></div>
+        <div class="skills-pillars">
+            <!-- Pillar 1: Product & Strategy -->
+            <div class="skill-pillar glass-card spotlight-card stagger-item" data-skill-group="strategy">
+                <div class="pillar-header">
+                    <div class="pillar-icon"><i class="fas fa-chess-knight"></i></div>
+                    <div>
+                        <h3 class="pillar-title">Product &amp; Strategy</h3>
+                        <p class="pillar-desc">Roadmaps, market intelligence &amp; regional expansion</p>
+                    </div>
+                </div>
+                <div class="pillar-items">
+                    <div class="skill-chip"><i class="fas fa-cogs"></i><span>Product Development</span></div>
+                    <div class="skill-chip"><i class="fas fa-chart-line"></i><span>Strategic Planning</span></div>
+                    <div class="skill-chip"><i class="fas fa-search"></i><span>Market Analysis</span></div>
+                    <div class="skill-chip"><i class="fas fa-briefcase"></i><span>Business Development</span></div>
+                    <div class="skill-chip"><i class="fas fa-globe"></i><span>GCC &amp; MENA Expansion</span></div>
+                </div>
+            </div>
 
-            <div class="skill-item stagger-item"><i class="fas fa-industry"></i><span>Factory Operations</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-truck-loading"></i><span>Supply Chain & Procurement</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-percentage"></i><span>Cost Optimization</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-sync-alt"></i><span>Process Improvement</span></div>
+            <!-- Pillar 2: Industrial & Operations -->
+            <div class="skill-pillar glass-card spotlight-card stagger-item" data-skill-group="operations">
+                <div class="pillar-header">
+                    <div class="pillar-icon"><i class="fas fa-industry"></i></div>
+                    <div>
+                        <h3 class="pillar-title">Industrial &amp; Operations</h3>
+                        <p class="pillar-desc">Manufacturing excellence, procurement &amp; efficiency</p>
+                    </div>
+                </div>
+                <div class="pillar-items">
+                    <div class="skill-chip"><i class="fas fa-industry"></i><span>Factory Operations</span></div>
+                    <div class="skill-chip"><i class="fas fa-truck-loading"></i><span>Supply Chain &amp; Procurement</span></div>
+                    <div class="skill-chip"><i class="fas fa-percentage"></i><span>Cost Optimization</span></div>
+                    <div class="skill-chip"><i class="fas fa-sync-alt"></i><span>Process Improvement</span></div>
+                    <div class="skill-chip"><i class="fas fa-headset"></i><span>After-Sales Support</span></div>
+                </div>
+            </div>
 
-            <div class="skill-item stagger-item"><i class="fas fa-users-cog"></i><span>Cross-Functional Leadership</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-handshake"></i><span>Negotiation Skills</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-bullseye"></i><span>KPI Management</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-network-wired"></i><span>B2B Sales Enablement</span></div>
+            <!-- Pillar 3: Leadership & Commercial -->
+            <div class="skill-pillar glass-card spotlight-card stagger-item" data-skill-group="leadership">
+                <div class="pillar-header">
+                    <div class="pillar-icon"><i class="fas fa-users-cog"></i></div>
+                    <div>
+                        <h3 class="pillar-title">Leadership &amp; Commercial</h3>
+                        <p class="pillar-desc">Team alignment, B2B growth &amp; executive KPIs</p>
+                    </div>
+                </div>
+                <div class="pillar-items">
+                    <div class="skill-chip"><i class="fas fa-users-cog"></i><span>Cross-Functional Leadership</span></div>
+                    <div class="skill-chip"><i class="fas fa-handshake"></i><span>Negotiation Skills</span></div>
+                    <div class="skill-chip"><i class="fas fa-bullseye"></i><span>KPI Management</span></div>
+                    <div class="skill-chip"><i class="fas fa-network-wired"></i><span>B2B Sales Enablement</span></div>
+                </div>
+            </div>
 
-            <div class="skill-item stagger-item"><i class="fas fa-globe"></i><span>GCC & MENA Expansion</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-headset"></i><span>After-Sales Support</span></div>
-
-            <div class="skill-item stagger-item"><i class="fas fa-database"></i><span>CRM: V-Tiger</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-database"></i><span>CRM: SAP</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-database"></i><span>CRM: Salesforce</span></div>
-
-            <div class="skill-item stagger-item"><i class="fas fa-file-excel"></i><span>MS Excel</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-file-word"></i><span>MS Word</span></div>
-            <div class="skill-item stagger-item"><i class="fas fa-file-powerpoint"></i><span>PowerPoint</span></div>
-
+            <!-- Pillar 4: Enterprise Systems & Tools -->
+            <div class="skill-pillar glass-card spotlight-card stagger-item" data-skill-group="tools">
+                <div class="pillar-header">
+                    <div class="pillar-icon"><i class="fas fa-layer-group"></i></div>
+                    <div>
+                        <h3 class="pillar-title">Enterprise Systems &amp; Tools</h3>
+                        <p class="pillar-desc">CRM platforms, analytics &amp; executive reporting</p>
+                    </div>
+                </div>
+                <div class="pillar-items">
+                    <div class="skill-chip"><i class="fas fa-database"></i><span>CRM: SAP</span></div>
+                    <div class="skill-chip"><i class="fas fa-database"></i><span>CRM: Salesforce</span></div>
+                    <div class="skill-chip"><i class="fas fa-database"></i><span>CRM: V-Tiger</span></div>
+                    <div class="skill-chip"><i class="fas fa-file-excel"></i><span>MS Excel</span></div>
+                    <div class="skill-chip"><i class="fas fa-file-word"></i><span>MS Word</span></div>
+                    <div class="skill-chip"><i class="fas fa-file-powerpoint"></i><span>PowerPoint</span></div>
+                </div>
+            </div>
         </div>
     </div>
 </section>
