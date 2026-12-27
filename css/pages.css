@@ -64,7 +64,8 @@
 }
 
 .hero-signature-img {
-    height: clamp(54px, 7.5vw, 84px);
+    height: clamp(44px, 7.5vw, 84px);
+    max-width: 100%;
     width: auto;
     object-fit: contain;
 }
@@ -361,9 +362,23 @@
 /* ==========================================================================
    Hero Responsive
    ========================================================================== */
+@media (max-width: 1140px) {
+    .badge-top {
+        left: -0.85rem;
+    }
+
+    .badge-bottom {
+        right: -0.85rem;
+    }
+}
+
 @media (max-width: 960px) {
     .hero-text {
         align-items: center;
+    }
+
+    .hero-status {
+        justify-content: center;
     }
 
     .hero-signature-wrap {
@@ -381,21 +396,21 @@
     }
 
     .portrait-frame {
-        width: min(100%, 310px);
+        width: min(100%, 300px);
     }
 
     .badge-top {
-        left: -0.75rem;
+        left: -0.5rem;
     }
 
     .badge-bottom {
-        right: -0.75rem;
+        right: -0.5rem;
     }
 
     .hero-metrics {
         grid-template-columns: repeat(2, 1fr);
-        gap: 1.25rem;
-        padding: 1.4rem;
+        gap: 1.1rem;
+        padding: 1.25rem;
     }
 
     .metric-divider {
@@ -403,9 +418,38 @@
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 768px), (max-height: 680px) {
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+@media (max-width: 540px) {
+    .hero-status {
+        font-size: 0.76rem;
+        padding: 0.4rem 0.85rem;
+        gap: 0.4rem;
+    }
+
+    .greeting {
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+    }
+
+    .hero-description {
+        font-size: 0.94rem;
+    }
+
+    .portrait-frame {
+        width: min(100%, 265px);
+    }
+
     .floating-badge {
         display: none;
+    }
+
+    .hero-buttons {
+        width: 100%;
     }
 
     .hero-buttons .btn {
@@ -414,5 +458,20 @@
 
     .hero-socials {
         margin-left: 0;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-metrics {
+        padding: 1rem 0.75rem;
+        gap: 0.85rem;
+    }
+
+    .metric-value {
+        font-size: 1.12rem;
+    }
+
+    .metric-label {
+        font-size: 0.66rem;
     }
 }

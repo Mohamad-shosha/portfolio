@@ -192,6 +192,7 @@ section:not(.hero)::before {
    ========================================================================== */
 .hero {
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     align-items: center;
     padding: calc(104px + env(safe-area-inset-top)) 0 4rem;
@@ -313,12 +314,30 @@ section:not(.hero)::before {
 /* ==========================================================================
    Responsive Layout Breakpoints
    ========================================================================== */
+@media (max-width: 1140px) and (min-width: 961px) {
+    .nav-container {
+        gap: 1rem;
+    }
+
+    .nav-logo-img {
+        height: 30px;
+    }
+
+    .nav-link {
+        padding: 0.4rem 0.72rem;
+        font-size: 0.82rem;
+    }
+}
+
 @media (max-width: 960px) {
     .nav-menu {
         position: fixed;
-        top: calc(68px + env(safe-area-inset-top));
+        top: calc(66px + env(safe-area-inset-top));
         left: 1rem;
         right: 1rem;
+        max-height: calc(100vh - 86px);
+        max-height: calc(100dvh - 86px);
+        overflow-y: auto;
         flex-direction: column;
         align-items: stretch;
         gap: 0.35rem;
@@ -380,15 +399,38 @@ section:not(.hero)::before {
 
 @media (max-width: 600px) {
     :root {
-        --container-padding: 1.15rem;
+        --container-padding: 1rem;
+        --section-padding: 3.5rem 0;
+    }
+
+    .nav-container {
+        padding: 0.7rem 1rem;
     }
 
     .nav-logo-img {
-        height: 30px;
+        height: 28px;
     }
 
     .hero {
-        padding-top: calc(92px + env(safe-area-inset-top));
-        padding-bottom: 3rem;
+        padding-top: calc(88px + env(safe-area-inset-top));
+        padding-bottom: 2.75rem;
+    }
+
+    .section-header {
+        margin-bottom: 2.25rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.94rem;
+    }
+}
+
+@media (max-width: 380px) {
+    :root {
+        --container-padding: 0.85rem;
+    }
+
+    .nav-logo-img {
+        height: 25px;
     }
 }
